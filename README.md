@@ -13,7 +13,7 @@
 
 ## Sobre mí
 
-Soy técnico informático y estoy terminando el ciclo de **Desarrollo de Aplicaciones Web**, después de sacarme el de **Sistemas Microinformáticos y Redes**. Me muevo entre los dos mundos: lo mismo monto y configuro un equipo que levanto una aplicación de principio a fin.
+Soy técnico informático, titulado en **Desarrollo de Aplicaciones Web** y en **Sistemas Microinformáticos y Redes**, y ahora curso la especialización en **Aprendizaje Automático**. Me muevo entre los dos mundos: lo mismo monto y configuro un equipo que levanto una aplicación de principio a fin.
 
 - Experiencia en **soporte técnico**, montaje de equipos y redes en entornos Windows y Linux.
 - Desarrollo **full-stack** y diseño de interfaces para la **administración pública**.
@@ -22,6 +22,26 @@ Soy técnico informático y estoy terminando el ciclo de **Desarrollo de Aplicac
 ---
 
 ## Proyectos destacados
+
+<table>
+  <tr>
+    <td width="45%" valign="top">
+      <a href="https://github.com/MarioHernandezDev/demeter"><img src="https://raw.githubusercontent.com/MarioHernandezDev/demeter/main/docs/capturas/mapa.webp" alt="Demeter: mapa de parcelas con el estado de cada finca y las últimas 24 horas" width="100%"></a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/MarioHernandezDev/demeter">Demeter</a> · el gemelo digital de tu finca de aguacates</h3>
+      <p>Aplicación web para ver en directo los sensores de una finca, recibir alertas y saber cuánto regar hoy. Incluye el terreno en 3D, predicción a 24 horas y un catálogo de 101 cultivos.</p>
+      <p>Proyecto en equipo de cinco personas para el II Reto Agrotech Startup 2026. Me encargué de la interfaz: el mapa de parcelas, la navegación, las animaciones y Demetreo, la mascota.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Reflex-5646ED?style=flat-square" alt="Reflex" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+      <img src="https://img.shields.io/badge/MapLibre-396CB2?style=flat-square&logo=maplibre&logoColor=white" alt="MapLibre" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <p><a href="https://github.com/MarioHernandezDev/demeter">Código</a> · <a href="https://github.com/MarioHernandezDev/demeter/blob/main/docs/capturas/trailer.mp4">Tráiler</a></p>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
@@ -45,6 +65,33 @@ Soy técnico informático y estoy terminando el ciclo de **Desarrollo de Aplicac
 </table>
 
 <table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/N13T4C0/ProyectoWebIA">Musicfy</a></h3>
+      <p>Recomendador musical con IA: eliges géneros, cuentas lo que te gusta y te propone de 3 a 5 artistas con el porqué. Práctica en equipo; hice el frontend y el despliegue en Vercel.</p>
+      <img src="https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+      <p><a href="https://proyectowebia.vercel.app/">Demo</a> · <a href="https://github.com/N13T4C0/ProyectoWebIA">Código</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/N13T4C0/pizarra">Pizarra</a></h3>
+      <p>Pizarra interactiva para tus objetivos del día, la semana, el mes y el año, con notas que se arrastran, hábitos con rachas y resumen de actividad.</p>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+      <p><a href="https://n13t4c0.github.io/pizarra/">Demo</a> · <a href="https://github.com/N13T4C0/pizarra">Código</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://portafolio-dev-bice-chi.vercel.app/">Portafolio 3D</a></h3>
+      <p>Mi portafolio: una sala retro de los 90 en 3D donde cada proyecto es una cápsula de una máquina gacha. Tiene modo rápido en 2D.</p>
+      <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+      <p><a href="https://portafolio-dev-bice-chi.vercel.app/">Ver web</a></p>
+    </td>
+  </tr>
   <tr>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/N13T4C0/AniHub">AniHub</a></h3>
